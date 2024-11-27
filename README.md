@@ -25,6 +25,8 @@
 <hr>
 <h2>List of my early projects:</h2>
 
+[Knowledge valut](https://dejvoss.github.io/knowledge-valut/links/links.html) - Website with usefull links to resources I get to know during my life jorney. The page also shows how quickly website can be build and managed using jekyll theme for websites hosted on Github Pages.
+
 [Some of my work live](https://deos.work) - Small portfolio created in react and hosted on Nginx server.
 
 [Web development knowledge library](https://dejvoss.github.io/web_dev_links_library/index.html) - A curated collection of links to articles, tutorials, and resources. It covers a wide spectrum from Front End and Back End, to Deployment & Version Control. Whether you're a seasoned developer or just starting out in web development, this resource hub provides quick access to essential tools and technologies to help you master your craft. [GitHub Repo(for tech)](https://github.com/dejvoss/web_dev_links_library)
