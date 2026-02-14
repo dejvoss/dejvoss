@@ -25,6 +25,8 @@
 <hr>
 <h2>List of my early projects:</h2>
 
+[WebScrapper Showcase](https://github.com/dejvoss/web_scrappers) - A Python web scraping sports data and ingested to the csv files or PostgreSQL database
+
 [Knowledge valut](https://dejvoss.github.io/knowledge-valut/links/links.html) - Website with usefull links to resources I get to know during my life jorney. The page also shows how quickly website can be build and managed using jekyll theme for websites hosted on Github Pages.
 
 [Some of my work live](https://deos.work) - Small portfolio created in react and hosted on Nginx server.
